@@ -1,4 +1,4 @@
-# Figure 1 reproduction
+# Figure 1 
 
 From this repository root, change into the listed panel directory and run its
 command there. Each command uses the bundled inputs and writes outputs in its
