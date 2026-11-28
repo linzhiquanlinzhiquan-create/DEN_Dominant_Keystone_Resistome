@@ -1,5 +1,5 @@
 [Uploading README.md…]()
-# Functional divergence of denitrifying communities is reflected in the antibiotic resistome: Distinct contributions of dominant and keystone taxa
+# Dominant and keystone taxa contribute differently to the resistome of denitrifying communities
 
 This repository contains analysis scripts and plotting data for our study of how dominant and keystone taxa contribute to antibiotic resistance gene (ARG) reservoirs and potential mobility in wastewater denitrifying communities.
 
