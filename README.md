@@ -3,4 +3,4 @@ This repository provides the analytical code for our study of wastewater resisto
 
 - [Figure 1](Figure1/) characterizes the resistome of denitrifying communities and evaluates the contribution of dominant taxa to antibiotic resistance gene (ARG) reservoirs.
 - [Figure 2](Figure2/) combines microbial network and genomic analyses to examine how keystone taxa are associated with potential ARG mobility.
-- The [supplementary analyses](FigureS/) provide ecological and comparative genomic context for the findings presented in the main figures.
+- The [supplementary analyses](FigureS/) provide ecological and comparative genomic context described in this work.
