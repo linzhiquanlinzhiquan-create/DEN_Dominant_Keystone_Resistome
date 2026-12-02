@@ -3,10 +3,13 @@ out_dir <- "correlation"
 dir.create(out_dir, showWarnings = FALSE)
 
 abundance <- as.matrix(read.csv(input_file, row.names = 1, check.names = FALSE))
-stopifnot(is.numeric(abundance), ncol(abundance) == 7L)
+stopifnot(is.numeric(abundance), ncol(abundance) > 0L)
+
 top <- head(order(rowSums(abundance, na.rm = TRUE), decreasing = TRUE), 500L)
 abundance <- abundance[top, , drop = FALSE]
-abundance <- abundance[rowSums(abundance > 0, na.rm = TRUE) >= 3L, , drop = FALSE]
+
+prevalence <- rowSums(abundance > 0, na.rm = TRUE) / ncol(abundance)
+abundance <- abundance[prevalence >= 0.40, , drop = FALSE]
 
 spearman <- Hmisc::rcorr(t(abundance), type = "spearman")
 rho <- spearman$r
