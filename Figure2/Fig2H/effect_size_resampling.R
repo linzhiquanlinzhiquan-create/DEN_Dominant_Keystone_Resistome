@@ -1,5 +1,8 @@
 # Input columns contain the analysis ID, MAG ID, fixed group, report flag and
 # four MAG-level outcomes. Report = 1 selects the analysis to write to the CSV.
+# Betweenness centrality was normalized within each connected
+# component of the undirected, unweighted ARG-sharing network
+
 args <- commandArgs(trailingOnly = TRUE)
 if (length(args) != 2L) {
   stop("Usage: Rscript effect_size_resampling.R traits.tsv results.csv", call. = FALSE)
