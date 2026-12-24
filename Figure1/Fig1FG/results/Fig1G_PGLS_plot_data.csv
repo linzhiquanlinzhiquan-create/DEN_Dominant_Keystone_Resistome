@@ -1,0 +1,3 @@
+"model_order","model_label","Model","Term","Estimate","StdErr","CI95_low","CI95_high","p.value","N","Lambda","AIC","contrast","n_Dominant","n_Non_dominant"
+1,"PL+CP","ARG_density_primary","DomStatusDominant",0.100910842463194,0.0317178443832472,0.03874386747203,0.163077817454359,0.00147219911156042,6281,0.743129431160335,1914.16841531574,"Dominant vs Non-dominant",59,6222
+2,"PL+CP+GS","ARG_density_genome_size_sensitivity","DomStatusDominant",0.0858768489914186,0.0315546983585476,0.0240296402086652,0.147724057774172,0.00651610553296944,6281,0.738683080368435,1818.03096978573,"Dominant vs Non-dominant",59,6222
